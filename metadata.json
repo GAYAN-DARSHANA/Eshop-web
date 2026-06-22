@@ -1,0 +1,6 @@
+{
+  "name": "LankaBay E-Commerce Marketplace",
+  "description": "Premium full-featured eBay-style e-commerce web application with robust bidding, active shipping tracking, and interactive AI catalog assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

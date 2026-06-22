@@ -1,0 +1,390 @@
+{
+  "products": [
+    {
+      "id": "p1",
+      "title": "Certified Ceylon Blue Sapphire Ring - 6.4 Carats 18K White Gold",
+      "category": "Jewelry & Watches",
+      "price": 3450,
+      "type": "auction",
+      "condition": "New",
+      "description": "A masterpiece crafted in Ceylon. Featuring a genuine, certified 6.4 carats Royal Blue Sapphire sourced directly from the mines of Ratnapura, Sri Lanka. Adorned with brilliant-cut natural side diamonds and set in a luxurious 18K white gold band. Includes certificate of gemological authenticity.",
+      "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&q=80&w=600",
+      "location": "Ratnapura, Sri Lanka",
+      "seller": {
+        "name": "CeylonGems_Official",
+        "rating": 99.8,
+        "feedbackCount": 1240
+      },
+      "shippingPrice": 45,
+      "endTime": 1782376499514,
+      "currentBid": 3450,
+      "bidsCount": 14,
+      "bidsHistory": [
+        {
+          "bidder": "s***8",
+          "amount": 3450,
+          "time": "2026-06-20T04:20:00Z"
+        },
+        {
+          "bidder": "l***e",
+          "amount": 3300,
+          "time": "2026-06-19T22:15:00Z"
+        },
+        {
+          "bidder": "a***p",
+          "amount": 3150,
+          "time": "2026-06-19T18:05:00Z"
+        }
+      ],
+      "buyItNowPrice": 4500,
+      "specs": [
+        {
+          "label": "Gemstone Type",
+          "value": "Natural Blue Sapphire"
+        },
+        {
+          "label": "Carat Weight",
+          "value": "6.40 Ct"
+        },
+        {
+          "label": "Metal",
+          "value": "18K White Gold"
+        },
+        {
+          "label": "Certification",
+          "value": "Ratnapura Gem Bureau (RGB)"
+        },
+        {
+          "label": "Origin",
+          "value": "Sri Lanka (Ceylon)"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Pure Organic Ceylon Pekoe Black Tea - Premium Hand-Picked Loose Leaf (500g)",
+      "category": "Groceries (Ceylon Products)",
+      "price": 24,
+      "type": "buy_it_now",
+      "condition": "New",
+      "description": "Experience the rich aroma and exquisite taste of 100% single-origin Ceylon Black Tea. Hand-picked at high-altitude tea gardens of Nuwara Eliya, Sri Lanka. This Pekoe grade loose leaf offers a bright golden color, smooth middle body, and a delicate floral finish. Sealed in foil for supreme freshness.",
+      "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&q=80&w=600",
+      "location": "Nuwara Eliya, Sri Lanka",
+      "seller": {
+        "name": "PureCeylonTea_Direct",
+        "rating": 99.4,
+        "feedbackCount": 890
+      },
+      "shippingPrice": 0,
+      "endTime": 1783398899514,
+      "specs": [
+        {
+          "label": "Tea Type",
+          "value": "Pekoe Loose Leaf Black Tea"
+        },
+        {
+          "label": "Weight",
+          "value": "500 Grams (1.1 lbs)"
+        },
+        {
+          "label": "Culturing Zone",
+          "value": "High-Grown (Above 6,000 ft)"
+        },
+        {
+          "label": "Ingredients",
+          "value": "100% Organic Camellia Sinensis"
+        },
+        {
+          "label": "Eco Certifications",
+          "value": "USDA Organic, FairTrade"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Authentic Traditional Hand-carved Sri Lankan Raksha Mask - Ambalangoda Gurulu",
+      "category": "Collectibles & Antiques",
+      "price": 79,
+      "type": "buy_it_now",
+      "condition": "Used (Like New)",
+      "description": "A genuine hand-carved Gurulu Raksha (Eagle Demon) mask manufactured in Ambalangoda, Sri Lanka, the historic capital of Sri Lankan folk puppetry and masks. This mask is sculpted using light, durable Kaduru wood (Strychnos nux-vomica), thoroughly dried, and painted meticulously using traditional, radiant eco-friendly pigments. Perfect as high-contrast wall art.",
+      "image": "https://images.unsplash.com/photo-1590073844006-33379778ae09?auto=format&fit=crop&q=80&w=600",
+      "location": "Ambalangoda, Sri Lanka",
+      "seller": {
+        "name": "LankaArtisans",
+        "rating": 100,
+        "feedbackCount": 312
+      },
+      "shippingPrice": 19,
+      "endTime": 1782794099514,
+      "specs": [
+        {
+          "label": "Material",
+          "value": "Kaduru Wood (Tropical Light Wood)"
+        },
+        {
+          "label": "Theme",
+          "value": "Gurulu Raksha (Eagle Guardian)"
+        },
+        {
+          "label": "Handicraft Location",
+          "value": "Ambalangoda workshops"
+        },
+        {
+          "label": "Dimensions",
+          "value": "12 x 10 x 5 inches"
+        },
+        {
+          "label": "Hanger Included",
+          "value": "Yes, back pre-wired loop"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "title": "Sony WH-1000XM4 Wireless Noise-Cancelling Headphones - Midnight Black",
+      "category": "Electronics",
+      "price": 135,
+      "type": "auction",
+      "condition": "Refurbished",
+      "description": "Certified factory refurbished Sony headphones. Includes all original cables, carry case, and accessories. This industry-class wireless headphone provides supreme noise cancellation, smart adaptive sound control, 30 hours of battery life, and high-res audio pairing. Tested to be in 100% functional working state.",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&q=80&w=600",
+      "location": "Colombo, Sri Lanka",
+      "seller": {
+        "name": "RetroTech_Lanka",
+        "rating": 98.2,
+        "feedbackCount": 4320
+      },
+      "shippingPrice": 8,
+      "endTime": 1782210899514,
+      "currentBid": 135,
+      "bidsCount": 8,
+      "bidsHistory": [
+        {
+          "bidder": "p***l",
+          "amount": 135,
+          "time": "2026-06-20T02:11:00Z"
+        },
+        {
+          "bidder": "m***r",
+          "amount": 125,
+          "time": "2026-06-19T20:30:00Z"
+        },
+        {
+          "bidder": "n***j",
+          "amount": 110,
+          "time": "2026-06-19T14:40:00Z"
+        }
+      ],
+      "buyItNowPrice": 185,
+      "specs": [
+        {
+          "label": "Form Factor",
+          "value": "Over Ear"
+        },
+        {
+          "label": "Noise Cancelling",
+          "value": "Active (ANC Dual Sensor)"
+        },
+        {
+          "label": "Battery Life",
+          "value": "Up to 30 Hours"
+        },
+        {
+          "label": "Connectivity",
+          "value": "Bluetooth 5.0, NFC, 3.5mm Aux"
+        },
+        {
+          "label": "Included warranty",
+          "value": "90-Day Seller Warranty"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "title": "Apple iPhone 15 Pro Max - 256GB - Natural Titanium (Fully Unlocked)",
+      "category": "Electronics",
+      "price": 1149,
+      "type": "buy_it_now",
+      "condition": "New",
+      "description": "Brand new, sealed factory unlocked Apple iPhone 15 Pro Max in stunning Natural Titanium colorway. Sourced from authorized Apple resellers with global 1-year warranty coverage. Equipped with the groundbreaking A17 Pro chip, custom Action button, powerful 7-lens zoom camera setup, and long-lasting USB-C battery.",
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&q=80&w=600",
+      "location": "Colombo, Sri Lanka",
+      "seller": {
+        "name": "PremiumStore_Lanka",
+        "rating": 99.1,
+        "feedbackCount": 15430
+      },
+      "shippingPrice": 6,
+      "endTime": 1783139699514,
+      "specs": [
+        {
+          "label": "Network",
+          "value": "Fully Unlocked (GSM & CDMA)"
+        },
+        {
+          "label": "Storage",
+          "value": "256 GB"
+        },
+        {
+          "label": "Color",
+          "value": "Natural Titanium"
+        },
+        {
+          "label": "Model Number",
+          "value": "A2849"
+        },
+        {
+          "label": "Condition Detail",
+          "value": "100% Brand New Sealed"
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "title": "Antique Handcrafted Ceylon Brass oil Lamp - Vintage Elephant Design (1940s)",
+      "category": "Collectibles & Antiques",
+      "price": 210,
+      "type": "auction",
+      "condition": "Used (Like New)",
+      "description": "Heavy solid brass antiquarian oil lamp from Kandy, Sri Lanka. Adorned with highly detailed engraving representing safety, luck, and traditional Ceylon elephants. Retains beautiful natural aging patina or can be polished for a bright gold finish. Fully functional oil wick chambers.",
+      "image": "https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&q=80&w=600",
+      "location": "Kandy, Sri Lanka",
+      "seller": {
+        "name": "KandyanHeritage",
+        "rating": 100,
+        "feedbackCount": 178
+      },
+      "shippingPrice": 28,
+      "endTime": 1782455699514,
+      "currentBid": 210,
+      "bidsCount": 3,
+      "bidsHistory": [
+        {
+          "bidder": "k***t",
+          "amount": 210,
+          "time": "2026-06-20T01:50:00Z"
+        },
+        {
+          "bidder": "h***9",
+          "amount": 195,
+          "time": "2026-06-19T11:20:00Z"
+        }
+      ],
+      "buyItNowPrice": 280,
+      "specs": [
+        {
+          "label": "Material",
+          "value": "100% Heirloom Solid Brass"
+        },
+        {
+          "label": "Approximate Age",
+          "value": "circa 1940 - Sri Lanka"
+        },
+        {
+          "label": "Weight",
+          "value": "2.8 Kilograms"
+        },
+        {
+          "label": "Design Theme",
+          "value": "Sinhalese Traditional Elephant"
+        },
+        {
+          "label": "Height",
+          "value": "18 inches"
+        }
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "id": "EB-SL-36408",
+      "placedTime": "2026-06-22T04:39:32.714Z",
+      "lastUpdated": "2026-06-22T04:39:32.714Z",
+      "items": [
+        {
+          "productId": "p2",
+          "title": "Pure Organic Ceylon Pekoe Black Tea - Premium Hand-Picked Loose Leaf (500g)",
+          "quantity": 1,
+          "price": 24,
+          "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&q=80&w=600",
+          "type": "buy",
+          "location": "Nuwara Eliya, Sri Lanka"
+        }
+      ],
+      "total": 24,
+      "customer": {
+        "name": "John Doe",
+        "email": "dgfashionmart@gmail.com",
+        "phone": "+94 77 1234567",
+        "address": "No 120, Kandy Road, Kiribathgoda, Sri Lanka"
+      },
+      "trackingStatus": "Order Placed",
+      "trackingLogs": [
+        {
+          "status": "Order Placed",
+          "location": "Nuwara Eliya, Sri Lanka",
+          "timestamp": "2026-06-22T04:39:32.714Z"
+        }
+      ]
+    },
+    {
+      "id": "EB-SL-84910",
+      "placedTime": "2026-06-18T10:30:00Z",
+      "lastUpdated": "2026-06-19T14:15:00Z",
+      "items": [
+        {
+          "productId": "p2",
+          "title": "Pure Organic Ceylon Pekoe Black Tea - Premium Hand-Picked Loose Leaf (500g)",
+          "quantity": 2,
+          "price": 24,
+          "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&q=80&w=600",
+          "type": "buy"
+        }
+      ],
+      "total": 48,
+      "customer": {
+        "name": "dgfashionmart",
+        "email": "dgfashionmart@gmail.com",
+        "phone": "+94 77 1234567",
+        "address": "No 45, Galle Road, Colombo 03, Sri Lanka"
+      },
+      "trackingStatus": "Shipped (SL Post)",
+      "trackingLogs": [
+        {
+          "status": "Shipped (SL Post)",
+          "location": "Colombo International Central Mail Exchange (CME)",
+          "timestamp": "2026-06-19T14:15:00Z"
+        },
+        {
+          "status": "Dispatched from Hub",
+          "location": "Sri Lanka Post Nuwara Eliya Post Office",
+          "timestamp": "2026-06-18T16:45:00Z"
+        },
+        {
+          "status": "Order Placed",
+          "location": "Nuwara Eliya Sorting Facility",
+          "timestamp": "2026-06-18T10:30:00Z"
+        }
+      ]
+    }
+  ],
+  "users": [
+    {
+      "username": "admin",
+      "passwordHash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+      "role": "admin",
+      "name": "LankaBay Admin",
+      "email": "admin@lankabay.lk"
+    },
+    {
+      "username": "customer",
+      "passwordHash": "b041c0aeb35bb0fa4aa668ca5a920b590196fdaf9a00eb852c9b7f4d123cc6d6",
+      "role": "customer",
+      "name": "John Doe",
+      "email": "john@gmail.com",
+      "phone": "+94 77 1234567",
+      "address": "No 120, Kandy Road, Kiribathgoda, Sri Lanka"
+    }
+  ]
+}
